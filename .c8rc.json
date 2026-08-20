@@ -1,0 +1,5 @@
+{
+  "all": false,
+  "exclude": ["dist/test/**", "dist/bin/**", "test/**"],
+  "excludeAfterRemap": true
+}
